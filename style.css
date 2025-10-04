@@ -1,0 +1,128 @@
+body {
+   background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center center;
+  background-attachment: fixed;
+  font-family: 'Poppins', sans-serif;
+  scroll-behavior: smooth;
+  background-color: #f9f9f9;
+  color: #333;
+}
+
+.bg-light {
+  background-color: transparent !important;
+}
+
+.container {
+  max-width: 900px;
+}
+
+.section {
+    /* background-color: rgba(255,255,255,0.6);  */
+}
+
+.section h2 {
+  font-size: 2rem;
+  font-weight: 600;
+  margin-bottom: 30px;
+  text-align: center;
+  width: 100%;
+}
+
+.section p {
+  font-size: 1.2rem;
+  line-height: 1.6;
+  text-align: center;
+  margin-top: 20px;
+  color: #333;
+}
+
+header#hero {
+  height: 100vh;
+  background: linear-gradient(to right, #4b6cb7, #182848);
+  color: white;
+}
+
+header h1 {
+  font-size: 2.5rem;
+  font-weight: 700;
+}
+
+header .display-4 {
+  color: white;
+}
+
+header .hello {
+  color: #ffcc00;
+}
+
+header .name {
+  color: #ffcc00;
+  font-size: 2.5rem;
+  font-weight: 700;
+}
+
+.hero-photo {
+  max-width: 500px;
+  border-radius: 50%;
+  border: 5px solid #ffcc00;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.3);
+}
+
+footer {
+  background-color: #000;
+  color: #fff;
+  font-size: 0.9rem;
+}
+
+ul {
+  padding-left: 20px;
+  text-align: left;
+}
+
+.contact-icons {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 30px;
+  font-size: 1rem;
+  padding-top: 20px;
+  max-width: 100%;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.contact-icons a,
+.contact-icons span {
+  color: #333;
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 500;
+  font-size: 1rem;
+}
+
+.contact-icons i {
+  font-size: 1.3rem;
+  color: #4b6cb7;
+  transition: color 0.3s ease;
+}
+
+.contact-icons a:hover i,
+.contact-icons a:hover {
+  color: #182848;
+}
+
+@media (max-width: 768px) {
+  .contact-icons {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .contact-icons a,
+  .contact-icons span {
+    justify-content: center;
+  }
+}
